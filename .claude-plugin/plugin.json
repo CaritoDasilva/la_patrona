@@ -6,8 +6,5 @@
   "keywords": [
     "orchestration", "epics", "subagents", "human-in-the-loop",
     "traceability", "evidence", "workflow", "project-lead"
-  ],
-  "skills": ["./skills/la-patrona"],
-  "commands": ["./commands"],
-  "agents": ["./agents"]
+  ]
 }
