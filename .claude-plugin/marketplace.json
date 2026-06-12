@@ -1,0 +1,11 @@
+{
+  "name": "la-patrona-marketplace",
+  "owner": { "name": "la_patrona" },
+  "plugins": [
+    {
+      "name": "la-patrona",
+      "source": "./",
+      "description": "Orquestador de épicas AI-run / human-gated (vendor-neutral)."
+    }
+  ]
+}

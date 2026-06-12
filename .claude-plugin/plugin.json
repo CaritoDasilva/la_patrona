@@ -1,0 +1,13 @@
+{
+  "name": "la-patrona",
+  "version": "0.1.0",
+  "description": "Orquestador de épicas AI-run / human-gated: descompone trabajo grande en historias aisladas, las ejecuta con subagentes de contexto fresco y las integra con evidencia verificable. Vendor-neutral. Funciona en Claude Code y Cowork.",
+  "author": { "name": "la_patrona" },
+  "keywords": [
+    "orchestration", "epics", "subagents", "human-in-the-loop",
+    "traceability", "evidence", "workflow", "project-lead"
+  ],
+  "skills": ["./skills/la-patrona"],
+  "commands": ["./commands"],
+  "agents": ["./agents"]
+}
